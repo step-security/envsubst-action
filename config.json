@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "danielr1996/envsubst-action",
+    "synced_tag": "1.1.0",
+    "synced_commit": "704434f349d6cf73fe52e977d59375ba2fb97232",
+    "archived": false
+  }
+}
